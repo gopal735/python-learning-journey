@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+myenv/
+venv/
+*.txt
+myfile.txt
+my_file.txt
+learning.txt
+sample.txt

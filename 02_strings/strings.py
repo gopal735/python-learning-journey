@@ -1,0 +1,182 @@
+"""
+============================================================
+  STRINGS
+============================================================
+String indexing, slicing, all built-in string methods, f-string formatting.
+
+Author  : Shusanta Kumar Paul
+GitHub : python-learning-journey
+============================================================
+"""
+
+# SECTION 4: Multiline string + indexing + for loop + while loop
+# 📚 কী শেখা হলো: Triple quote string, character access by index, loop দিয়ে iterate করা।
+# মূল ধারণা: '''...''', name[0], for char in name, while count < 5
+# 💡 কেন দরকার: Text processing, password validation, word count — সব জায়গায় এটা লাগে।
+
+# 📚 What you learned: Triple-quote strings, accessing characters by index, iterating with loops.
+# Key concepts: '''...''', name[0], for char in name, while count < 5
+# 💡 Why it matters: Text processing, password validation, word count — this is used everywhere.
+# =====================================================
+name = '''Learning Python
+status="in progress
+keep going '''
+
+print(name[0])
+print(name[1])
+print(name[2])
+print(name[3])
+print(name[4])
+print(name[5])
+print(name[6])
+print(name[7])
+print(name[8])
+# print(name[100]) -> এটা IndexError দিবে কারন string এর length এর বাইরে index access করা হচ্ছে
+
+print("lets use a for loop \n")
+for character in name:
+  print(character)
+
+# next part - while loop
+count = 0
+while count < 5:
+  print(count)
+  count = count + 1
+
+# =====================================================
+
+# SECTION 5: String slicing
+# 📚 কী শেখা হলো: String এর নির্দিষ্ট অংশ [start:end] দিয়ে কাটা এবং built-in method ব্যবহার।
+# মূল ধারণা: fruit[0:4], fruit[-3:-1], .upper() .lower() .strip() .replace() .split()
+# 💡 কেন দরকার: User input clean করা, email থেকে domain বের করা, text format করতে slicing অপরিহার্য।
+
+# 📚 What you learned: Cutting specific parts of a string with [start:end] and using built-in methods.
+# Key concepts: fruit[0:4], fruit[-3:-1], .upper() .lower() .strip() .replace() .split()
+# 💡 Why it matters: Cleaning user input, extracting domains from emails, formatting text — slicing is essential.
+# =====================================================
+names = "Alice"
+print(names[0:5])
+print(len(names))
+
+fruit = "mango"
+len1 = len(fruit)
+print(len1)
+print(fruit[0:4])
+print(fruit[1:4])
+print(fruit[:4])
+print(fruit[0:-3])
+print(fruit[-3:-1])
+
+nm = "Diana"
+print(nm[:-4])
+print(nm[-4:-2])
+
+# strings are immutable
+a = "Alice Bob"
+print(len(a))
+print(a.upper())
+print(a.lower())
+b = "welcome to the console!!!"
+print(b.strip("!"))
+print(a.replace("Alice", "Carol"))
+print(a.split(" "))
+
+blogheading = "introduce to js"
+print(blogheading.capitalize())
+
+# =====================================================
+
+# SECTION 6: String methods (সব মেথড একসাথে)
+# 📚 কী শেখা হলো: Python string এর সব গুরুত্বপূর্ণ built-in method এক section এ।
+# মূল ধারণা: .center() .count() .endswith() .find() .index() .isalnum() .isalpha() .istitle() .swapcase() .title()
+# 💡 কেন দরকার: Form validation, text formatting, username/email check — সব জায়গায় এই methods কাজে লাগে।
+
+# 📚 What you learned: All important built-in string methods in Python in a single section.
+# Key concepts: .center() .count() .endswith() .find() .index() .isalnum() .isalpha() .istitle() .swapcase() .title()
+# 💡 Why it matters: Form validation, text formatting, username/email checks — these methods are used everywhere.
+# =====================================================
+str1 = "welcome to our to our console"
+# count + center
+print(str1.center(50))
+print(a.count("Alice"))
+
+# endswith
+print(b.endswith("!!!"))
+print(b.endswith("to", 4, 10))
+
+# find
+str1 = "he is a honest man"
+print(str1.find("mannn"))  # পাওয়া না গেলে -1 return করে
+
+# index
+print(str1.index("honest"))
+
+# isalnum() - শুধু সংখ্যা ও অক্ষর থাকলে True হয়
+str1 = "welcometoourplace"
+print(str1.isalnum())
+
+# isalpha() - শুধু অক্ষর থাকতে হবে
+str1 = "welcome"
+print(str1.isalpha())
+
+# islower() - শুধু lowercase অক্ষর থাকলে True
+str1 = "hello world"
+print(str1.islower())
+
+# isprintable() - sob characters printable kina check kore
+str1 = "we wish you a merry christmas"
+print(str1.isprintable())
+
+# isspace() - স্ট্রিং-এর ভেতরে শুধু space থাকলে True
+str1 = " "
+print(str1.isspace())
+
+# istitle() - প্রতিটি word-এর প্রথম অক্ষর capital হতে হবে
+str1 = "World Health Organizations"
+print(str1.istitle())
+
+# isupper() - সব অক্ষর capital হতে হবে
+str1 = "WORLD HEALTH ORGANIZATIONS"
+print(str1.isupper())
+
+# swapcase - upper to lower, lower to upper
+str1 = "python is an important language for me"
+print(str1.swapcase())
+
+# title() - সব word-এর প্রথম অক্ষর capital হয়
+str1 = ("he is a honest man")
+print(str1.title())
+
+
+# =====================================================
+
+# SECTION 15: f-string formatting
+# 📚 কী শেখা হলো: Python 3.6+ এর f-string — string এর ভেতরে variable সরাসরি বসানো।
+# মূল ধারণা: f'হ্যালো {name}', {price:.2f} দশমিক 2 ঘর, {price:.0f} পূর্ণসংখ্যা, '{}' .format()
+# 💡 কেন দরকার: ML output: f'Accuracy: {acc:.4f}' — log message, price display সবখানে f-string সবচেয়ে সহজ।
+
+# 📚 What you learned: Python 3.6+ f-strings — inserting variables directly inside strings.
+# Key concepts: f'Hello {name}', {price:.2f} 2 decimal places, {price:.0f} integer, '{}' .format()
+# 💡 Why it matters: ML output: f'Accuracy: {acc:.4f}' — log messages, price display — f-strings are the easiest way.
+# =====================================================
+letter = "hey my name is {} and i am from {}"
+country = "bangladesh"
+name = "Alice"
+print(letter.format(name, country))
+print(f"hey my name is {name} and i am from {country}")
+print("hey my name is {name} and i am from {country}")  # এখানে f নাই, তাই {} literal text হিসেবে print হবে, variable বসবে না
+
+price = 49.0009
+txt = f"for only {price:.2f} dollars"  # .2f মানে: দশমিকের পরে ২টি ডিজিট (যেমন: 49.10) দেখাবে
+print(txt)
+
+txt = f"for only {price:.0f}"  # .0f মানে দশমিকের পর কোনো সংখ্যা দেখাবে না, পূর্ণসংখ্যা দেখাবে
+print(txt)
+
+txt = f"for only {price:.3f}"  # .3f মানে দশমিকের পর ৩টি ডিজিট থাকবে
+print(txt)
+
+print(f"{2*30}")
+
+
+# =====================================================
