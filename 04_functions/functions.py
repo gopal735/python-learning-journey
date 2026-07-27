@@ -9,6 +9,15 @@ GitHub : python-learning-journey
 ============================================================
 """
 
+# 🖥️ নোট: নিচে প্রতিটা কোড ব্লকের পরে "✅ OUTPUT" কমেন্ট যোগ করা হয়েছে —
+# এই স্ক্রিপ্ট (python3 filename.py) রান করলে ঠিক যা প্রিন্ট হয়, তাই। GitHub-এ
+# কোড না চালিয়েই ফলাফল বোঝার জন্য এটা রাখা হয়েছে (আসলে রান করে যাচাই করা)।
+#
+# 🖥️ NOTE: A "✅ OUTPUT" comment is added after every code block below — this is
+# the exact printed result of running this script (python3 filename.py). It's
+# here so anyone reading it on GitHub can see the result without running it
+# themselves (verified by actually executing the script).
+
 # SECTION 10: Functions - basic, return, *args, default args
 # 📚 কী শেখা হলো: Function এর বিভিন্ন রূপ — সাধারণ, default parameter, keyword argument।
 # মূল ধারণা: def func(a,b), pass, default value (a=9), keyword arg (b=9), *args tuple
@@ -38,6 +47,13 @@ c = 8
 d = 7
 isgreater(c, d)
 calculate_mean(c, d)
+# ----------------------------------------------------
+# ✅ OUTPUT (আউটপুট):
+# the first number is greater
+# 4.235294117647059
+# the first number is greater
+# 3.7333333333333334
+# ----------------------------------------------------
 
 
 # function with default argument
@@ -48,6 +64,12 @@ def average(a=9, b=1):
 average(4, 6)
 average(b=9)
 average(b=9, a=21)
+# ----------------------------------------------------
+# ✅ OUTPUT (আউটপুট):
+# the average is 5.0
+# the average is 9.0
+# the average is 15.0
+# ----------------------------------------------------
 
 
 # =====================================================
@@ -66,6 +88,10 @@ def name(fname, mname="john", lname="watson"):
 
 
 name("alice", "marie", "curie")
+# ----------------------------------------------------
+# ✅ OUTPUT (আউটপুট):
+# hello alice marie curie
+# ----------------------------------------------------
 
 
 # *args দিয়ে অসংখ্য argument নেওয়া যায়, এবং এটাকে tuple হিসেবে treat করে
@@ -77,6 +103,10 @@ def average_print(*numbers):
 
 
 average_print(5, 6, 7)
+# ----------------------------------------------------
+# ✅ OUTPUT (আউটপুট):
+# average is: 6.0
+# ----------------------------------------------------
 
 
 # return method - *args + return
@@ -89,6 +119,10 @@ def average(*numbers):
 
 c = average(5, 6, 7, 1)
 print(c)
+# ----------------------------------------------------
+# ✅ OUTPUT (আউটপুট):
+# 4.75
+# ----------------------------------------------------
 
 
 # =====================================================
@@ -109,6 +143,11 @@ def square(n):
 
 square(5)
 print(square.__doc__)
+# ----------------------------------------------------
+# ✅ OUTPUT (আউটপুট):
+# 25
+# takes in a number n, returns the square of n
+# ----------------------------------------------------
 
 
 # RECURSION - factorial
@@ -122,6 +161,12 @@ def factorial(n):
 print(factorial(3))
 print(factorial(4))
 print(factorial(5))
+# ----------------------------------------------------
+# ✅ OUTPUT (আউটপুট):
+# 6
+# 24
+# 120
+# ----------------------------------------------------
 
 
 # fibonacci series
@@ -138,6 +183,13 @@ print(fibonacci(6))
 print(fibonacci(7))
 print(fibonacci(8))
 print(fibonacci(9))
+# ----------------------------------------------------
+# ✅ OUTPUT (আউটপুট):
+# 8
+# 13
+# 21
+# 34
+# ----------------------------------------------------
 
 
 # =====================================================
@@ -159,12 +211,15 @@ def double_func(x):
 
 double = lambda x: x * 2
 print(double(5))
+# ✅ OUTPUT: 10
 
 cube = lambda x: x * x * x
 print(cube(3))
+# ✅ OUTPUT: 27
 
 avg = lambda x, y, z: (x + y + z) / 3
 print(avg(3, 5, 6))
+# ✅ OUTPUT: 4.666666666666667
 
 
 # map
@@ -176,6 +231,11 @@ print(cube(3))
 l = [1, 2, 3, 4, 5, 6]
 newl = list(map(cube, l))  # function টা list এর প্রতিটা উপাদানে apply করে নতুন list বানায়
 print(newl)
+# ----------------------------------------------------
+# ✅ OUTPUT (আউটপুট):
+# 27
+# [1, 8, 27, 64, 125, 216]
+# ----------------------------------------------------
 
 
 # filter
@@ -185,6 +245,10 @@ def filter_function(a):
 
 newnewl = list(filter(filter_function, l))  # filter একটা condition নেয়, condition true হওয়া elements রাখে
 print(newnewl)
+# ----------------------------------------------------
+# ✅ OUTPUT (আউটপুট):
+# [5, 6]
+# ----------------------------------------------------
 
 
 # reduce
@@ -193,6 +257,10 @@ numbers = [1, 2, 3, 4, 5, 6, 7]
 total_sum = reduce(lambda x, y: x + y, numbers)
 # reduce লিস্টের উপাদানগুলোকে একে একে combine করে (যেমন: যোগ, গুণ) একটা single ফলাফল দেয়
 print(total_sum)
+# ----------------------------------------------------
+# ✅ OUTPUT (আউটপুট):
+# 28
+# ----------------------------------------------------
 
 
 # =====================================================
@@ -210,6 +278,11 @@ a = 4
 b = "4"
 print(a is b)   # is - object এর memory address তুলনা করে
 print(a == b)   # == - value তুলনা করে
+# ----------------------------------------------------
+# ✅ OUTPUT (আউটপুট):
+# False
+# False
+# ----------------------------------------------------
 
 
 # if __name__ == "__main__"
@@ -221,6 +294,10 @@ def welcome2():
 # তখন welcome2() ফাংশনটি call হবে
 if __name__ == "__main__":
   welcome2()
+# ----------------------------------------------------
+# ✅ OUTPUT (আউটপুট):
+# this function runs only when the script is executed directly
+# ----------------------------------------------------
 
 
 # os module notes (reference হিসেবে রাখা হলো):
@@ -267,6 +344,11 @@ def my_function():
 
 my_function()
 print(x)  # x এর নতুন মান প্রিন্ট হবে (যা ৪)
+# ----------------------------------------------------
+# ✅ OUTPUT (আউটপুট):
+# 5
+# 4
+# ----------------------------------------------------
 
 # globals()
 a = 17
@@ -282,6 +364,14 @@ def update_global_a():
 
 update_global_a()
 print(a)
+# ----------------------------------------------------
+# ✅ OUTPUT (আউটপুট):
+# 16
+# 23
+# 💡 কেন এমন: function এর ভেতরে "a = 16" লাইন থাকায় Python ঐ 'a' কে পুরো function জুড়ে
+# local ধরে নেয়, তাই ভেতরের print(a) local 16-ই দেখায়; globals()['a']=23 শুধু বাইরের
+# global 'a' বদলায়, যেটা function শেষ হওয়ার পর print(a) এ 23 হিসেবে দেখা যায়।
+# ----------------------------------------------------
 
 
 # =====================================================
