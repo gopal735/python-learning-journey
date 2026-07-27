@@ -143,10 +143,12 @@ print(fibonacci(9))
 # =====================================================
 
 # SECTION 25: lambda function, map, filter, reduce
+# lambda-এর কাজ এক লাইনে ছোট Function বানানো।
 # 📚 কী শেখা হলো: Functional programming — ছোট function, list transformation, single value তে combine।
 # মূল ধারণা: lambda x: x*2, map(func,list) সবগুলোতে apply, filter(func,list) condition, reduce(lambda x,y: x+y, list)
 # 💡 কেন দরকার: Data pipeline, PyTorch/TF preprocessing, sort key — lambda ছাড়া এগুলো verbose হয়ে যায়।
 
+#"Lambda is used to create small, one-line functions."
 # 📚 What you learned: Functional programming — small functions, list transformation, combining into a single value.
 # Key concepts: lambda x: x*2, map(func,list) applies to all, filter(func,list) by condition, reduce(lambda x,y: x+y, list)
 # 💡 Why it matters: Data pipelines, PyTorch/TF preprocessing, sort keys — without lambda these become verbose quickly.
@@ -162,7 +164,7 @@ cube = lambda x: x * x * x
 print(cube(3))
 
 avg = lambda x, y, z: (x + y + z) / 3
-print(avg(3, 5, 6))  # original এ ভুল করে avg কে call ছাড়া print করা হয়েছিল, এখানে fix করা হলো
+print(avg(3, 5, 6))
 
 
 # map
