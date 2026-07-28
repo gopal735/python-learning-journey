@@ -21,11 +21,19 @@ GitHub : python-learning-journey
 print("Hello World")
 print("hello world")
 print("my name is\nAlice")
+# eta run korle output ashe:
+# Hello World
+# hello world
+# my name is
+# Alice
 
 # next part
 print("hey", 9, 7, sep="~", end="009")
 print()
 print("Alice")
+# output:
+# hey~9~7009
+# Alice
 
 a = complex(6, 9)
 print(a)
@@ -35,6 +43,12 @@ print(b)
 print("the type of a is", type(a))
 print("the type of b is", type(b))
 print("the type of c is", type(c))
+# output:
+# (6+9j)
+# Alice
+# the type of a is <class 'complex'>
+# the type of b is <class 'str'>
+# the type of c is <class 'bool'>
 
 list1 = [8, 4, 6, [4, 7], ["apple", "banana"]]
 print(list1)
@@ -42,6 +56,10 @@ tuple1 = (("apple", "banana", "lion", "monkey"))
 print(tuple1)
 dict1 = {"name": "Alice", "age": 18, "canvote": True}
 print(dict1)
+# ei block run korle:
+# [8, 4, 6, [4, 7], ['apple', 'banana']]
+# ('apple', 'banana', 'lion', 'monkey')
+# {'name': 'Alice', 'age': 18, 'canvote': True}
 
 # next part - basic arithmetic
 a = 50
@@ -49,6 +67,10 @@ b = 3
 print("the value of", a, "+", b, "is:", a + b)
 print("the value of", a, "-", b, "is:", a - b)
 print("the value of", a, "*", b, "is:", a * b)
+# output:
+# the value of 50 + 3 is: 53
+# the value of 50 - 3 is: 47
+# the value of 50 * 3 is: 150
 
 # excersize - string to int conversion and sum
 string = "15"
@@ -56,6 +78,7 @@ number = 7
 string_number = int(string)
 total_sum_str = number + string_number
 print("the sum of both num is:", total_sum_str)
+# output: the sum of both num is: 22
 
 # =====================================================
 
@@ -78,6 +101,14 @@ timestap = time.strftime('%M')
 print(timestap)
 timestap = time.strftime('%S')
 print(timestap)
+# ----------------------------------------------------
+# ✅ OUTPUT (আউটপুট) — এই ৪ লাইনের output সময়ের উপর নির্ভরশীল, তাই তুমি রান করলে
+# ভিন্ন সময় দেখাবে। নিচেরটা যখন এই ফাইল রান করে টেস্ট করা হয়েছিল তখনকার output:
+# 18:07:33
+# 18
+# 07
+# 33
+# ----------------------------------------------------
 
 # create a program capable of displaying questions to the user like kbc
 # use list data type to store the questions and their correct answer
@@ -120,6 +151,11 @@ def calculator(choice, num1=0, num2=0):
 # calculator function কে call করে দেখা হলো (demo)
 calculator(1, 10, 5)
 calculator(4, 10, 0)
+# ei block run korle:
+# Welcome to the calculator
+# The sum of 10 and 5 is 15
+# Welcome to the calculator
+# Cannot divide by zero
 
 
 # =====================================================
